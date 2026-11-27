@@ -12,7 +12,7 @@ pkgbase = xdg-desktop-portal-ash
 	makedepends = git
 	makedepends = make
 	depends = dbus
-	source = xdg-desktop-portal-ash::git+https://github.com/neo-lacros/xdg-desktop-portal-ash.git#tag=v${pkgver}
+	source = xdg-desktop-portal-ash::git+https://github.com/neo-lacros/xdg-desktop-portal-ash.git#tag=v1.0
 	sha256sums = SKIP
 
 pkgname = xdg-desktop-portal-ash

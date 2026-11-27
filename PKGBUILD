@@ -14,7 +14,7 @@ license=('MIT')
 depends=('dbus')
 makedepends=('gcc' 'git' 'make')
 source=(
-  'xdg-desktop-portal-ash::git+https://github.com/neo-lacros/xdg-desktop-portal-ash.git#tag=v${pkgver}'
+  "xdg-desktop-portal-ash::git+https://github.com/neo-lacros/xdg-desktop-portal-ash.git#tag=v${pkgver}"
 )
 sha256sums=('SKIP')
 
