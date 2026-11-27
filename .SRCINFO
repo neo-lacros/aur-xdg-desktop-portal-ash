@@ -1,0 +1,18 @@
+pkgbase = xdg-desktop-portal-ash
+	pkgdesc = FreeDesktop XDG Desktop Portal backend for the ChromiumOS Ash DE
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://github.com/neo-lacros/xdg-desktop-portal-ash
+	arch = x86_64
+	arch = aarch64
+	arch = i686
+	arch = riscv64
+	license = MIT
+	makedepends = gcc
+	makedepends = git
+	makedepends = make
+	depends = dbus
+	source = xdg-desktop-portal-ash::git+https://github.com/neo-lacros/xdg-desktop-portal-ash.git#tag=v${pkgver}
+	sha256sums = SKIP
+
+pkgname = xdg-desktop-portal-ash
