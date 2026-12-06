@@ -11,6 +11,8 @@ pkgbase = xdg-desktop-portal-ash
 	makedepends = gcc
 	makedepends = git
 	makedepends = make
+	makedepends = cros-dbus-client-headers
+	makedepends = cros-protofiles
 	depends = dbus
 	source = xdg-desktop-portal-ash::git+https://github.com/neo-lacros/xdg-desktop-portal-ash.git#tag=v1.0
 	sha256sums = SKIP
